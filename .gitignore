@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local field notes (local-first: keep precise site data out of git)
+*.local.md
+notes/
+drafts/
+field-data/
+
+# Logs and temporary files
+*.log
+tmp/
+.cache/
+
+# Node (tests only; no dependencies are required)
+node_modules/
+npm-debug.log*
